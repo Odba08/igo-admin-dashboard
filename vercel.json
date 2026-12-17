@@ -1,6 +1,22 @@
 {
   "rewrites": [
     {
+      "source": "/eliminar-cuenta",
+      "destination": "/eliminar-cuenta.html"
+    },
+    {
+      "source": "/eliminar-cuenta/",
+      "destination": "/eliminar-cuenta.html"
+    },
+    {
+      "source": "/delete-account",
+      "destination": "/eliminar-cuenta.html"
+    },
+    {
+      "source": "/delete-account/",
+      "destination": "/eliminar-cuenta.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

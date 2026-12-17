@@ -31,6 +31,7 @@ const PublicLegalPage = () => {
       document.title = "Términos y Condiciones | IGO Store";
     } else if (pathname.includes("eliminar") || pathname.includes("delete")) {
       setActiveTab("eliminar-cuenta");
+      setContactTopic("eliminar-cuenta");
       document.title = "Eliminación de Cuenta y Datos | IGO Store";
     } else {
       setActiveTab("soporte");
